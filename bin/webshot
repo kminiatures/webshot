@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Resolve the real location of this script (follows symlinks) and run webshot.mjs next to it.
+self="$(readlink -f "${BASH_SOURCE[0]}")"
+exec node "$(dirname "$self")/../webshot.mjs" "$@"

@@ -1,0 +1,17 @@
+{
+  "name": "webshot",
+  "version": "0.1.0",
+  "description": "Tiny CLI that takes screenshots of web pages with headless Chromium (Playwright)",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "webshot": "bin/webshot"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kminiatures/webshot.git"
+  },
+  "dependencies": {
+    "playwright-core": "1.65.2"
+  }
+}
